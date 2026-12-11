@@ -27,6 +27,9 @@ The library theoretically supports every machine with Go and CGo, but if the bui
 - macOS (amd64)
 - macOS (arm64)
 
+> [!WARNING]
+> There are currently transient CI errors on macOS (problem on github's side), which mean macOS's prebuilts are updated more rarely than Linux and Windows
+
 Additionnal architectures can be added by getting a standalone build of the go module, and adding an issue/PR to add a CI job.
 
 ## Contributing
